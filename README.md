@@ -8,12 +8,12 @@ It extracts 28 lexical and host-based features (length, IP host, subdomains, sus
 
 ## Results
 
-> Fill this in after you train on the real dataset (numbers come from `reports/metrics.json`).
-
 | Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
 | --- | --- | --- | --- | --- | --- |
-| Logistic Regression | | | | | |
-| Random Forest | | | | | |
+| Logistic Regression | 99.39% | 99.93% | 98.65% | 0.9928 | 0.9965 |
+| **Random Forest** (saved) | **99.58%** | 99.88% | **99.14%** | **0.9951** | **0.9978** |
+
+Test set: 47,074 URLs. Random Forest missed 172 phishing URLs (false negatives) and wrongly flagged 24 legitimate ones (false positives).
 
 Dataset: PhiUSIIL Phishing URL Dataset (UCI, id 967), 80/20 stratified split, duplicate URLs removed before splitting.
 
